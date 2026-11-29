@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive traffic light simulator with a live countdown.">
+  <title>Traffic Light Simulator</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-icon">✦</span> SIGNAL<span class="brand-light">FLOW</span></div>
+      <span class="live-pill"><span class="live-dot"></span> LIVE SIMULATION</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">INTERACTIVE TRAFFIC CONTROL</p>
+      <h1>Traffic Light <span>Simulator</span></h1>
+      <p class="subtitle">Watch the signal change automatically. You can also control the cycle and customize each timer.</p>
+    </section>
+
+    <section class="dashboard">
+      <div class="signal-panel">
+        <div class="panel-heading">
+          <div><p class="eyebrow">SIGNAL DISPLAY</p><h2>Intersection A</h2></div>
+          <span class="status-chip" id="statusChip">STOP</span>
+        </div>
+        <div class="scene">
+          <div class="signal-housing" aria-label="Traffic light">
+            <div class="lamp red" id="redLamp"><span></span></div>
+            <div class="lamp yellow" id="yellowLamp"><span></span></div>
+            <div class="lamp green" id="greenLamp"><span></span></div>
+          </div>
+          <div class="signal-pole"></div>
+          <div class="ground-line"></div>
+        </div>
+        <div class="countdown-area">
+          <p class="eyebrow">TIME REMAINING</p>
+          <div class="countdown" id="countdown" aria-live="polite">10<span>s</span></div>
+          <p class="phase-text" id="phaseText">Vehicles must stop</p>
+          <div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
+        </div>
+      </div>
+
+      <aside class="control-panel">
+        <div class="panel-heading"><div><p class="eyebrow">CONTROLS</p><h2>Simulation</h2></div><span class="gear">⚙</span></div>
+        <div class="control-buttons">
+          <button class="primary-btn" id="startPauseBtn">Ⅱ &nbsp; Pause</button>
+          <button class="secondary-btn" id="resetBtn">↻ &nbsp; Reset</button>
+        </div>
+        <div class="divider"></div>
+        <div class="settings-heading"><div><h3>Timer settings</h3><p>Set duration for each signal</p></div><span class="unit">SECONDS</span></div>
+        <label class="duration-row">
+          <span class="color-label"><i class="mini-dot red-dot"></i> Red light</span>
+          <input type="number" id="redDuration" min="1" max="120" value="10">
+        </label>
+        <label class="duration-row">
+          <span class="color-label"><i class="mini-dot yellow-dot"></i> Yellow light</span>
+          <input type="number" id="yellowDuration" min="1" max="120" value="3">
+        </label>
+        <label class="duration-row">
+          <span class="color-label"><i class="mini-dot green-dot"></i> Green light</span>
+          <input type="number" id="greenDuration" min="1" max="120" value="8">
+        </label>
+        <button class="save-btn" id="saveBtn">Apply timer settings</button>
+        <p class="message" id="message" role="status"></p>
+      </aside>
+    </section>
+
+    <section class="sequence-panel">
+      <div><p class="eyebrow">SIGNAL SEQUENCE</p><h2>How it works</h2></div>
+      <div class="sequence">
+        <div class="sequence-item"><i class="mini-dot red-dot"></i><div><b>Red</b><small>Stop</small></div><span id="redLabel">10s</span></div>
+        <span class="arrow">→</span>
+        <div class="sequence-item"><i class="mini-dot green-dot"></i><div><b>Green</b><small>Go</small></div><span id="greenLabel">8s</span></div>
+        <span class="arrow">→</span>
+        <div class="sequence-item"><i class="mini-dot yellow-dot"></i><div><b>Yellow</b><small>Prepare to stop</small></div><span id="yellowLabel">3s</span></div>
+        <span class="loop">↻</span>
+      </div>
+    </section>
+
+    <footer>SignalFlow Traffic Light Simulator <span>•</span> Built with HTML, CSS, JavaScript & Python</footer>
+  </main>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
