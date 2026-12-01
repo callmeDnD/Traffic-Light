@@ -2,3 +2,452 @@
 :root{--bg:#0b1020;--panel:#121a2d;--muted:#8e9bb4;--text:#f3f6ff;--line:#26334b;--red:#ff465b;--yellow:#ffca4b;--green:#28d99a}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#1a2b4a 0%,var(--bg) 55%);color:var(--text);font-family:'DM Sans',sans-serif;min-height:100vh}.app{max-width:1050px;margin:auto;padding:28px 24px 22px}.topbar{display:flex;align-items:center;justify-content:space-between}.brand{font:700 19px 'Space Grotesk';letter-spacing:1.5px}.brand-icon{color:#72a7ff;margin-right:8px}.brand-light{color:#7faaff}.live-pill{font-size:10px;letter-spacing:1.2px;color:#a8bad5;border:1px solid #34435d;padding:8px 12px;border-radius:30px}.live-dot{display:inline-block;width:7px;height:7px;background:var(--green);border-radius:50%;margin-right:7px;box-shadow:0 0 10px var(--green)}.intro{text-align:center;margin:53px 0 34px}.eyebrow{font-size:10px;font-weight:700;letter-spacing:1.7px;color:#8092b2;margin:0 0 9px}.intro h1{font:700 clamp(30px,5vw,44px) 'Space Grotesk';margin:0;letter-spacing:-1.5px}.intro h1 span{color:#81aaff}.subtitle{font-size:14px;color:var(--muted);max-width:550px;line-height:1.6;margin:12px auto 0}.dashboard{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}.signal-panel,.control-panel,.sequence-panel{background:linear-gradient(145deg,#151f35,#10182a);border:1px solid var(--line);border-radius:17px;padding:23px;box-shadow:0 15px 45px #0002}.panel-heading{display:flex;align-items:center;justify-content:space-between}.panel-heading h2,.sequence-panel h2{font:600 18px 'Space Grotesk';margin:0}.status-chip{font-size:10px;letter-spacing:1px;font-weight:700;color:#ff9aa5;background:#ff465b18;border:1px solid #ff465b55;border-radius:20px;padding:7px 12px}.status-chip.go{color:#6ff0bf;background:#28d99a18;border-color:#28d99a55}.status-chip.caution{color:#ffdc83;background:#ffca4b18;border-color:#ffca4b55}.scene{height:250px;position:relative;display:flex;justify-content:center;align-items:flex-start;padding-top:17px;overflow:hidden}.signal-housing{position:relative;z-index:2;width:91px;padding:13px 14px;background:linear-gradient(90deg,#202a3d,#080d18 48%,#202a3d);border:2px solid #35425a;border-radius:22px;box-shadow:0 12px 25px #0008;display:flex;flex-direction:column;gap:11px}.lamp{height:54px;width:54px;border-radius:50%;background:#202a37;border:4px solid #303c50;display:grid;place-items:center;transition:.2s}.lamp span{height:100%;width:100%;border-radius:50%;opacity:.12}.lamp.red span{background:radial-gradient(circle at 35% 30%,#ffb0b8,var(--red) 55%,#9d1429)}.lamp.yellow span{background:radial-gradient(circle at 35% 30%,#fff1ad,var(--yellow) 55%,#a76a0b)}.lamp.green span{background:radial-gradient(circle at 35% 30%,#b2ffe0,var(--green) 55%,#087d59)}.lamp.active.red{box-shadow:0 0 25px #ff465b66;border-color:#ff7887}.lamp.active.yellow{box-shadow:0 0 25px #ffca4b66;border-color:#ffdc83}.lamp.active.green{box-shadow:0 0 25px #28d99a66;border-color:#6ff0bf}.lamp.active span{opacity:1}.signal-pole{position:absolute;top:244px;height:35px;width:13px;background:linear-gradient(90deg,#35445e,#182238);border-radius:5px}.ground-line{position:absolute;bottom:0;width:75%;height:1px;background:#34425b}.countdown-area{text-align:center;border-top:1px solid var(--line);padding-top:17px}.countdown{font:700 43px 'Space Grotesk';line-height:1.1;font-variant-numeric:tabular-nums}.countdown span{font-size:17px;color:#8fa1bd;margin-left:3px}.phase-text{font-size:12px;color:var(--muted);margin:5px 0 14px}.progress-track{height:5px;background:#26334b;border-radius:10px;overflow:hidden;max-width:290px;margin:auto}.progress-bar{height:100%;width:100%;background:var(--red);border-radius:10px;transition:width .2s linear,background .2s}.gear{font-size:20px;color:#91a5c7}.control-buttons{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:25px}button{font:600 12px 'DM Sans';border:0;border-radius:9px;padding:13px;cursor:pointer;transition:transform .15s,filter .15s}button:hover{filter:brightness(1.12);transform:translateY(-1px)}button:active{transform:translateY(0)}.primary-btn{background:#79a5ff;color:#091326}.secondary-btn{background:#26344d;color:#dce7fa;border:1px solid #3a4a66}.divider{height:1px;background:var(--line);margin:24px 0 20px}.settings-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.settings-heading h3{font:600 14px 'Space Grotesk';margin:0 0 4px}.settings-heading p{font-size:11px;color:var(--muted);margin:0}.unit{font-size:9px;letter-spacing:1px;color:#7184a4}.duration-row{display:flex;justify-content:space-between;align-items:center;margin:12px 0;font-size:12px;color:#d5deee}.color-label{display:flex;align-items:center;gap:9px}.mini-dot{width:9px;height:9px;display:inline-block;border-radius:50%}.red-dot{background:var(--red);box-shadow:0 0 9px #ff465b66}.yellow-dot{background:var(--yellow);box-shadow:0 0 9px #ffca4b66}.green-dot{background:var(--green);box-shadow:0 0 9px #28d99a66}.duration-row input{width:76px;padding:8px 9px;border-radius:7px;border:1px solid #35445e;background:#0d1525;color:white;text-align:center;font:600 12px 'DM Sans';outline:none}.duration-row input:focus{border-color:#79a5ff}.save-btn{width:100%;margin-top:10px;background:#1d2b44;color:#a9c5ff;border:1px solid #3b5279}.message{font-size:10px;min-height:13px;color:#7ce5b8;margin:9px 0 0;text-align:center}.sequence-panel{margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:20px}.sequence{display:flex;align-items:center;gap:17px}.sequence-item{display:flex;align-items:center;gap:8px}.sequence-item div{display:flex;flex-direction:column;gap:2px}.sequence-item b{font-size:11px}.sequence-item small{font-size:9px;color:var(--muted)}.sequence-item>span{font-size:10px;color:#91a3c0;margin-left:4px}.arrow,.loop{color:#627694;font-size:15px}footer{text-align:center;color:#65748e;font-size:10px;padding:23px 0 0}footer span{padding:0 5px;color:#91a5c7}
 @media(max-width:700px){.app{padding:20px 14px}.intro{margin:40px 0 25px}.dashboard{grid-template-columns:1fr}.signal-panel,.control-panel{padding:19px}.sequence-panel{align-items:flex-start;flex-direction:column}.sequence{width:100%;justify-content:space-between;gap:5px}.sequence-item{gap:5px}.sequence-item>span{display:none}.arrow{font-size:12px}.scene{height:235px}.signal-pole{top:229px}}@media(max-width:380px){.sequence{flex-wrap:wrap}.arrow{display:none}.sequence-item{margin-right:8px}}
+
+.scene{
+  perspective:700px;
+  background:
+    linear-gradient(145deg,rgba(115,166,255,.06),transparent 45%),
+    radial-gradient(ellipse at 50% 100%,#1d2b45 0,#11192a 58%,#0d1424 100%);
+  border-radius:12px;
+  border-bottom:1px solid #34425b;
+  transform-style:preserve-3d;
+  isolation:isolate;
+}
+.road{
+  position:absolute;
+  left:50%;
+  bottom:-17px;
+  width:150%;
+  height:78px;
+  transform:translateX(-50%) rotateX(58deg);
+  transform-origin:50% 100%;
+  background:
+    repeating-linear-gradient(90deg,#26334a 0 48px,#1c2840 48px 96px);
+  border-top:3px solid #a4b3ca33;
+  z-index:-1;
+}
+.crosswalk{
+  position:absolute;
+  left:50%;
+  bottom:4px;
+  width:180px;
+  height:44px;
+  display:flex;
+  justify-content:space-between;
+  transform:translateX(-50%) rotateX(58deg);
+  transform-origin:50% 100%;
+  z-index:1;
+}
+.crosswalk span{
+  width:21px;
+  height:44px;
+  background:#dfe8f3;
+  opacity:.72;
+  transform:skewX(-8deg);
+}
+.signal-housing{
+  transform:rotateY(-4deg) translateZ(28px);
+  margin-top:-2px;
+}
+.signal-pole{
+  z-index:1;
+  top:222px;
+  box-shadow:0 0 12px #0008;
+}
+.car{
+  position:absolute;
+  left:-82px;
+  bottom:45px;
+  width:84px;
+  height:50px;
+  z-index:5;
+  filter:drop-shadow(0 10px 7px #050811);
+  transform-style:preserve-3d;
+  animation:carMove 8s linear infinite;
+  animation-play-state:paused;
+}
+.scene[data-phase="green"] .car{animation-play-state:running}
+.scene[data-phase="red"] .car,
+.scene[data-phase="yellow"] .car{animation-play-state:paused}
+.scene.paused .car,
+.scene.paused .pedestrian{animation-play-state:paused!important}
+.car-body{
+  position:absolute;
+  left:4px;
+  bottom:7px;
+  width:76px;
+  height:30px;
+  border-radius:13px 20px 8px 7px;
+  background:linear-gradient(160deg,#76aaff 0%,#315da8 48%,#18366d 100%);
+  border:1px solid #91baff;
+  box-shadow:inset -8px -7px 12px #102954,inset 5px 4px 7px #9fc1ff55;
+  transform:rotateY(-8deg);
+}
+.car-cabin{
+  position:absolute;
+  left:20px;
+  bottom:23px;
+  width:42px;
+  height:22px;
+  border-radius:10px 14px 3px 3px;
+  background:linear-gradient(135deg,#6d96c8,#1d3658);
+  border:1px solid #91baff;
+  clip-path:polygon(18% 0,72% 0,100% 100%,0 100%);
+}
+.car-window{
+  position:absolute;
+  top:5px;
+  width:14px;
+  height:12px;
+  background:linear-gradient(135deg,#b9d8ef,#315777);
+  opacity:.82;
+}
+.car-window.front{right:5px;clip-path:polygon(20% 0,100% 0,100% 100%,0 100%)}
+.car-window.rear{left:5px;clip-path:polygon(0 0,75% 0,100% 100%,0 100%)}
+.car-light{
+  position:absolute;
+  right:-1px;
+  width:7px;
+  height:8px;
+  border-radius:2px;
+  background:#fff3bd;
+  box-shadow:0 0 9px #fff1a4;
+}
+.car-light.left{top:5px}.car-light.right{bottom:5px}
+.wheel{
+  position:absolute;
+  bottom:2px;
+  width:18px;
+  height:18px;
+  border-radius:50%;
+  background:radial-gradient(circle,#8ea1bd 0 20%,#182238 24% 54%,#060911 58%);
+  border:1px solid #53627a;
+  animation:wheelSpin .7s linear infinite;
+  animation-play-state:paused;
+}
+.scene[data-phase="green"]:not(.paused) .wheel{animation-play-state:running}
+.wheel-left{left:13px}.wheel-right{right:9px}
+.car-shadow{
+  position:absolute;
+  left:-3px;
+  bottom:-3px;
+  width:92px;
+  height:12px;
+  border-radius:50%;
+  background:#05071199;
+  filter:blur(3px);
+}
+.pedestrian{
+  position:absolute;
+  right:18%;
+  bottom:28px;
+  width:42px;
+  height:82px;
+  z-index:6;
+  transform-origin:50% 100%;
+  animation:personCross 8s linear infinite;
+  animation-play-state:paused;
+  filter:drop-shadow(0 8px 5px #050811);
+}
+.scene[data-phase="red"] .pedestrian{animation-play-state:running}
+.scene[data-phase="green"] .pedestrian,
+.scene[data-phase="yellow"] .pedestrian{animation-play-state:paused}
+.person-shadow{
+  position:absolute;
+  bottom:-2px;
+  left:-3px;
+  width:48px;
+  height:9px;
+  border-radius:50%;
+  background:#05071199;
+  filter:blur(2px);
+}
+.person-head{
+  position:absolute;
+  left:12px;
+  top:0;
+  width:19px;
+  height:19px;
+  border-radius:50%;
+  background:radial-gradient(circle at 35% 25%,#ffd6ae,#b97853 65%,#6c402e);
+  box-shadow:inset -3px -2px 5px #75452f;
+}
+.person-body{
+  position:absolute;
+  left:9px;
+  top:18px;
+  width:25px;
+  height:38px;
+  border-radius:9px 9px 5px 5px;
+  background:linear-gradient(135deg,#ffcf4b,#b66c15);
+  border:1px solid #ffd86c;
+  transform:rotateY(-12deg);
+  box-shadow:inset -5px -4px 7px #7d490e;
+}
+.person-arm,.person-leg{
+  position:absolute;
+  width:7px;
+  border-radius:5px;
+  background:#b97853;
+  transform-origin:50% 4px;
+}
+.person-arm{top:23px;height:32px}.person-arm.left{left:5px;transform:rotate(18deg)}
+.person-arm.right{right:4px;transform:rotate(-18deg)}
+.person-leg{top:53px;height:27px;background:linear-gradient(#26385e,#11192c)}
+.person-leg.left{left:10px}.person-leg.right{right:9px}
+.scene[data-phase="red"]:not(.paused) .person-arm.left,
+.scene[data-phase="red"]:not(.paused) .person-leg.right{animation:limbLeft .55s ease-in-out infinite alternate}
+.scene[data-phase="red"]:not(.paused) .person-arm.right,
+.scene[data-phase="red"]:not(.paused) .person-leg.left{animation:limbRight .55s ease-in-out infinite alternate}
+@keyframes carMove{
+  0%{left:-82px}
+  100%{left:calc(100% + 35px)}
+}
+@keyframes personCross{
+  0%{right:-8%;transform:translateY(8px) rotateY(5deg)}
+  48%{transform:translateY(-2px) rotateY(5deg)}
+  100%{right:102%;transform:translateY(8px) rotateY(5deg)}
+}
+@keyframes wheelSpin{to{transform:rotate(360deg)}}
+@keyframes limbLeft{to{transform:rotate(-22deg)}}
+@keyframes limbRight{to{transform:rotate(22deg)}}
+@media(prefers-reduced-motion:reduce){
+  .scene[data-phase="green"] .car,
+  .scene[data-phase="red"] .pedestrian{animation-duration:20s}
+}
+
+/* Top-down intersection */
+.scene{
+  perspective:none;
+  transform-style:flat;
+  background:
+    radial-gradient(ellipse at 20% 20%,#284432 0,transparent 35%),
+    radial-gradient(ellipse at 80% 75%,#284432 0,transparent 35%),
+    #1b3028;
+}
+.road{
+  left:0;
+  top:0;
+  bottom:auto;
+  width:100%;
+  height:100%;
+  transform:none;
+  border:0;
+  z-index:0;
+  background:none;
+}
+.road::before,.road::after{
+  content:"";
+  position:absolute;
+  background-color:#353d4a;
+  box-shadow:inset 0 0 0 2px #626a7338,0 0 0 1px #171e28;
+}
+.road::before{
+  left:0;
+  top:27%;
+  width:100%;
+  height:46%;
+  background-image:
+    linear-gradient(#a6adbb66,#a6adbb66),
+    repeating-linear-gradient(90deg,#d9dce144 0 20px,transparent 20px 39px);
+  background-size:100% 1px,100% 2px;
+  background-position:center,center;
+  background-repeat:no-repeat;
+}
+.road::after{
+  left:31%;
+  top:0;
+  width:38%;
+  height:100%;
+  background-image:
+    linear-gradient(90deg,#a6adbb66,#a6adbb66),
+    repeating-linear-gradient(0deg,#d9dce144 0 20px,transparent 20px 39px);
+  background-size:1px 100%,2px 100%;
+  background-position:center,center;
+  background-repeat:no-repeat;
+}
+.crosswalk{
+  position:absolute;
+  left:auto;
+  bottom:auto;
+  width:auto;
+  height:auto;
+  display:flex;
+  gap:4px;
+  transform:none;
+  transform-origin:center;
+  z-index:2;
+}
+.crosswalk span{
+  flex:none;
+  width:7px;
+  height:27px;
+  background:#e2e7ec;
+  opacity:.88;
+  transform:none;
+}
+.signal-housing{
+  position:absolute;
+  left:8px;
+  top:8px;
+  width:45px;
+  padding:5px;
+  border-radius:11px;
+  gap:4px;
+  transform:none;
+  margin:0;
+  z-index:8;
+  box-shadow:0 3px 8px #0008;
+}
+.lamp{
+  width:31px;
+  height:31px;
+  border-width:2px;
+}
+.signal-pole,.ground-line{display:none}
+.car{
+  left:-55px;
+  bottom:calc(50% - 46px);
+  width:38px;
+  height:58px;
+  animation:carMove 8s linear infinite;
+}
+.car-body{
+  left:5px;
+  bottom:5px;
+  width:28px;
+  height:48px;
+  border-radius:10px 10px 6px 6px;
+  transform:none;
+  background:linear-gradient(90deg,#254a83,#5790e2 48%,#254a83);
+  box-shadow:inset 5px 0 7px #102954,inset -4px 0 7px #102954;
+}
+.car-cabin{
+  left:4px;
+  bottom:10px;
+  width:20px;
+  height:25px;
+  border-radius:7px 7px 3px 3px;
+  clip-path:none;
+  background:linear-gradient(90deg,#294866,#a1c8e8 50%,#294866);
+  border:1px solid #91baff88;
+}
+.car-window{
+  display:none;
+}
+.car-light{
+  top:2px;
+  right:5px;
+  width:6px;
+  height:4px;
+}
+.car-light.left{left:5px;right:auto}
+.car-light.right{top:auto;bottom:2px;opacity:.65;background:#ff6876;box-shadow:0 0 5px #ff6876}
+.wheel{
+  left:1px;
+  width:7px;
+  height:12px;
+  border-radius:3px;
+  background:#090d15;
+  border:1px solid #727e91;
+}
+.wheel-left{top:10px;bottom:auto}
+.wheel-right{top:36px;right:1px;left:auto;bottom:auto}
+.car-shadow{
+  left:3px;
+  bottom:3px;
+  width:33px;
+  height:51px;
+  filter:blur(4px);
+}
+.pedestrian{
+  left:calc(50% - 13px);
+  right:auto;
+  bottom:-30px;
+  width:14px;
+  height:29px;
+  animation:personCross 8s linear infinite;
+}
+.person-shadow{display:none}
+.person-head{
+  left:3px;
+  top:0;
+  width:9px;
+  height:9px;
+}
+.person-body{
+  left:3px;
+  top:8px;
+  width:9px;
+  height:13px;
+  border-radius:4px;
+}
+.person-arm{top:9px;width:3px;height:12px}
+.person-arm.left{left:1px}
+.person-arm.right{right:1px}
+.person-leg{top:19px;width:3px;height:9px}
+.person-leg.left{left:3px}
+.person-leg.right{right:3px}
+@keyframes carMove{
+  0%{left:-55px;transform:rotate(90deg)}
+  100%{left:calc(100% + 17px);transform:rotate(90deg)}
+}
+@keyframes personCross{
+  0%{bottom:-30px}
+  100%{bottom:calc(100% + 30px)}
+}
+@media(max-width:700px){
+  .scene{height:235px}
+  .signal-housing{left:6px;top:6px}
+}
+.crosswalk-north-south{
+  left:72%;
+  top:27%;
+  width:15%;
+  height:46%;
+  flex-direction:column;
+  justify-content:space-evenly;
+  gap:0;
+}
+.crosswalk-north-south span{
+  width:100%;
+  height:5px;
+}
+.car{
+  left:calc(31% - 48px);
+  transform:rotate(90deg);
+  animation:none;
+}
+.scene[data-phase="green"] .car{
+  animation:carMove var(--car-duration, 6s) linear 1 both;
+}
+.scene[data-phase="yellow"] .car{
+  left:calc(100% + 17px);
+}
+.pedestrian{
+  left:calc(79.5% - 7px);
+  bottom:calc(100% + 30px);
+  animation:none;
+}
+.scene[data-phase="red"] .pedestrian{
+  animation:personCross var(--pedestrian-duration, 7.5s) linear 1 both;
+}
+.scene:not(.paused)[data-phase="red"] .person-arm.left,
+.scene:not(.paused)[data-phase="red"] .person-leg.right{
+  animation:limbLeft .55s ease-in-out infinite alternate;
+}
+.scene:not(.paused)[data-phase="red"] .person-arm.right,
+.scene:not(.paused)[data-phase="red"] .person-leg.left{
+  animation:limbRight .55s ease-in-out infinite alternate;
+}
+.scene.paused .person-arm,.scene.paused .person-leg{
+  animation-play-state:paused;
+}
+@keyframes carMove{
+  0%{left:calc(31% - 48px);transform:rotate(90deg)}
+  100%{left:calc(100% + 17px);transform:rotate(90deg)}
+}
+@keyframes personCross{
+  0%{bottom:-30px}
+  100%{bottom:calc(100% + 30px)}
+}

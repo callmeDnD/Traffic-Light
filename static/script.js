@@ -15,6 +15,10 @@ const $ = (id) => document.getElementById(id);
 
 function render() {
   const phase = phases[phaseIndex];
+  $("scene").dataset.phase = phase;
+  $("scene").classList.toggle("paused", !running);
+  $("scene").style.setProperty("--pedestrian-duration", `${Math.max(0.25, durations.red * 0.75)}s`);
+  $("scene").style.setProperty("--car-duration", `${Math.max(0.25, durations.green * 0.75)}s`);
   ["red", "yellow", "green"].forEach(color => {
     $(`${color}Lamp`).classList.toggle("active", color === phase);
   });

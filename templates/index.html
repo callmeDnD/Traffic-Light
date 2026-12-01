@@ -26,7 +26,34 @@
           <div><p class="eyebrow">SIGNAL DISPLAY</p><h2>Intersection A</h2></div>
           <span class="status-chip" id="statusChip">STOP</span>
         </div>
-        <div class="scene">
+        <div class="scene" id="scene" data-phase="red">
+          <div class="crosswalk crosswalk-north-south" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <div class="road" aria-hidden="true"></div>
+          <div class="car" id="car" aria-label="Animated car">
+            <div class="car-shadow"></div>
+            <div class="car-body">
+              <div class="car-cabin">
+                <div class="car-window front"></div>
+                <div class="car-window rear"></div>
+              </div>
+              <div class="car-light left"></div>
+              <div class="car-light right"></div>
+            </div>
+            <div class="wheel wheel-left"></div>
+            <div class="wheel wheel-right"></div>
+          </div>
+          <div class="pedestrian" id="pedestrian" aria-label="Animated pedestrian">
+            <div class="person-shadow"></div>
+            <div class="person-head"></div>
+            <div class="person-body"></div>
+            <div class="person-arm left"></div>
+            <div class="person-arm right"></div>
+            <div class="person-leg left"></div>
+            <div class="person-leg right"></div>
+          </div>
           <div class="signal-housing" aria-label="Traffic light">
             <div class="lamp red" id="redLamp"><span></span></div>
             <div class="lamp yellow" id="yellowLamp"><span></span></div>
